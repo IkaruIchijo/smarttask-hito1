@@ -1,0 +1,9 @@
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\exception\DuplicateTaskException.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\exception\InvalidTaskException.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\exception\TaskNotFoundException.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\model\NormalTask.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\model\Priority.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\model\Task.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\model\UrgentTask.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\repository\TaskRepository.java
+C:\Users\safaa\OneDrive\Desktop\Smartask\smarttask-hito1\src\main\java\cl\smarttask\domain\service\TaskService.java

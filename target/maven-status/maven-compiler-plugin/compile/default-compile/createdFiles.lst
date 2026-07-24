@@ -1,0 +1,9 @@
+cl\smarttask\domain\model\Task.class
+cl\smarttask\domain\service\TaskService.class
+cl\smarttask\domain\model\Priority.class
+cl\smarttask\domain\exception\TaskNotFoundException.class
+cl\smarttask\domain\repository\TaskRepository.class
+cl\smarttask\domain\model\NormalTask.class
+cl\smarttask\domain\exception\InvalidTaskException.class
+cl\smarttask\domain\exception\DuplicateTaskException.class
+cl\smarttask\domain\model\UrgentTask.class
