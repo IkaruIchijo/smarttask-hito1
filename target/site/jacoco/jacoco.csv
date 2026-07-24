@@ -1,9 +1,0 @@
-GROUP,PACKAGE,CLASS,INSTRUCTION_MISSED,INSTRUCTION_COVERED,BRANCH_MISSED,BRANCH_COVERED,LINE_MISSED,LINE_COVERED,COMPLEXITY_MISSED,COMPLEXITY_COVERED,METHOD_MISSED,METHOD_COVERED
-smarttask-hito1,cl.smarttask.domain.service,TaskService,0,116,0,14,0,29,0,15,0,8
-smarttask-hito1,cl.smarttask.domain.model,Task,0,39,0,0,0,16,0,8,0,8
-smarttask-hito1,cl.smarttask.domain.model,NormalTask,0,6,0,0,0,2,0,1,0,1
-smarttask-hito1,cl.smarttask.domain.model,Priority,0,21,0,0,0,4,0,1,0,1
-smarttask-hito1,cl.smarttask.domain.model,UrgentTask,0,6,0,0,0,2,0,1,0,1
-smarttask-hito1,cl.smarttask.domain.exception,InvalidTaskException,0,4,0,0,0,2,0,1,0,1
-smarttask-hito1,cl.smarttask.domain.exception,DuplicateTaskException,0,5,0,0,0,2,0,1,0,1
-smarttask-hito1,cl.smarttask.domain.exception,TaskNotFoundException,0,5,0,0,0,2,0,1,0,1
